@@ -1,0 +1,74 @@
+body {
+    font-family: 'DejaVu Sans Mono', monospace;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.logo img {
+    width: 150px; /* Регулируйте размер логотипа по необходимости */
+    height: auto;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    font-weight: bold;
+    margin-left: 20px;
+    transition: color 0.3s;
+}
+
+.navigation a:hover {
+    color: #007bff;
+}
+
+.container {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+
+.image-container {
+    background: url('/static/main/img/contacts.jpg') no-repeat center center/cover;
+    width: 100vw;
+    height: 40vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 100px;
+}
+
+h1 {
+    color: white;
+    width: 100%;
+    text-align: center;
+    font-weight: bold;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+}
+
+
+.contact-info h2 {
+    font-size: 1.5em;
+    margin-top: 20px;
+    color: #333;
+}
+
+.contact-info p {
+    font-size: 1em;
+    color: #555;
+    margin: 5px 0;
+}

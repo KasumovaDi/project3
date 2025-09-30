@@ -1,0 +1,86 @@
+body {
+    font-family: 'DejaVu Sans Mono', monospace;
+    margin: 0;
+    padding: 0;
+    text-align: center; /* Центрируем весь текст */
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logo img {
+    width: 150px; /* Регулируйте размер логотипа по необходимости */
+    height: auto;
+}
+
+.image-container {
+    background: url('/static/main/img/project.jpg') no-repeat center center/cover;
+    width: 100vw;
+    height: 40vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 100px;
+}
+h4 {
+    color: white;
+    width: 100%;
+    text-align: center;
+    font-weight: bold;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    font-size: 18px;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    font-weight: bold;
+    margin-left: 20px;
+    transition: color 0.3s;
+}
+
+.navigation a:hover {
+    color: #007bff;
+}
+
+
+.btn-danger {
+    background-color: #dc3545; /* Красный цвет */
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-danger:hover {
+    background-color: #c82333; /* Темнее красный при наведении */
+}
+
+/* Центрирование контента */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center; /* Центрируем текст внутри контейнера */
+}
+
+/* Стили для формы удаления аккаунта */
+.delete-account-form {
+    margin-top: 20px;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    display: inline-block;
+    text-align: center;
+}

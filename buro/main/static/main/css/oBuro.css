@@ -1,0 +1,177 @@
+body {
+    font-family: 'DejaVu Sans Mono', monospace;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.logo img {
+    width: 150px; /* Регулируйте размер логотипа по необходимости */
+    height: auto;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    font-weight: bold;
+    margin-left: 20px;
+    transition: color 0.3s;
+}
+
+.navigation a:hover {
+    color: #007bff;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.first-text {
+    font-size: 24px;
+    margin-left: 300px;
+    margin-right: 300px;
+}
+
+.last-text {
+    font-size: 24px;
+    margin-left: 300px;
+    margin-top: 50px;
+    padding-bottom: 100px;
+    margin-right: 300px;
+}
+
+.tasks {
+    margin-left: 700px;
+    position: relative;
+}
+
+.tasks .tasks-elements {
+    font-size: 24px;
+}
+
+.image-container {
+    background: url('/static/main/img/buro.jpg') no-repeat center center/cover;
+    width: 100vw;
+    height: 40vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 100px;
+}
+
+h1 {
+    color: white;
+    width: 100%;
+    text-align: center;
+    font-weight: bold;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+}
+
+
+h3 {
+    font-weight: bold;
+    margin-left: 300px;
+    margin-right: 300px;
+    margin-top: 100px;
+    color: black;
+}
+
+h3 a {
+    color: black; /* Черный цвет текста */
+    text-decoration: none; /* Убираем подчеркивание */
+}
+
+h3 a:hover {
+    text-decoration: underline; /* Подчеркивание при наведении */
+}
+
+h2 {
+    margin-top: 100px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+ul {
+    list-style: disc;
+    padding-left: 0;
+}
+
+ul li {
+    width: 100%;
+    text-align: left;
+    padding: 20px;
+}
+
+table.principles-table {
+    border-collapse: collapse;
+    font-family: 'Arial', sans-serif;
+    font-size: 18px;
+    margin-top: 50px;
+    margin-left: 300px;
+    margin-right: 300px;
+}
+
+table.principles-table th,
+table.principles-table td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+table.principles-table th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+}
+
+table.principles-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+button {
+    background-color: #3498db;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+section h2 {
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+
+
+
+
+
+
+
+
